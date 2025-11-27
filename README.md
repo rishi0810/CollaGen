@@ -1,36 +1,63 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+<div align="center">
+  <img src="public/logo.webp" alt="Musicality Logo" width="128" height="128">
+</div>
 
-## Getting Started
+# CollaGen
 
-First, run the development server:
+A modern web-based collage editor with advanced image processing and color grading capabilities. Create, customize, and export professional-quality photo collages with powerful filtering and text overlay features.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+<div align="center"> 
+<img src="https://img.shields.io/badge/next%20js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next JS"/>
+<img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" alt="ShadCN UI"/>
+<img src="https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
+</div>
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Features
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+### Canvas Management
+- Pre-designed grid templates for quick collage setup
+- Custom canvas size and aspect ratio configuration
+- Real-time grid preview for template selection
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Cell Operations
+- Drag-and-drop image placement with intuitive positioning
+- Multi-selection and layer management with visible z-index controls
+- Text cells with full typography control
+- Image transformation tools including scale, rotation, and offset adjustment
+- Flexible cell masking with rectangle, rounded rectangle, and circular shapes
 
-## Learn More
+### Image Processing
+- Real-time filter application on individual cells or globally
+- Advanced filters: brightness, contrast, saturation, hue shift, sepia, vignette, film grain, and curves
+- WebGL-accelerated image processing for performance
+- Quick preset filters (Vintage, Vibrant, B&W, Film)
 
-To learn more about Next.js, take a look at the following resources:
+### Text Editing
+- Rich text formatting with font family selection
+- Font size, weight, and style controls
+- Text alignment options
+- Custom text and background colors
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Export
+- Multiple export formats: PNG, JPEG, WebP
+- Adjustable quality and scale settings
+- Real-time dimension preview
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Additional Features
+- Undo/redo history for all edits
+- Preview mode for viewing final composition
+- Zoom controls for precise editing
+- Asset library with thumbnail management
+- Double-click image panning within cells
 
-## Deploy on Vercel
+## Technology Stack
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Framework**: Next.js 16 with App Router
+- **Build Tool**: Turbopack
+- **Styling**: Tailwind CSS v4
+- **State Management**: Zustand
+- **Image Processing**: WebGL for filter rendering
+- **Component Library**: shadcn/ui
+- **Icons**: Lucide React
+- **Utilities**: UUID for unique IDs, IndexedDB for persistence
